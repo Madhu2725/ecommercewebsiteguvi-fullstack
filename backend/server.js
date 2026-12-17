@@ -17,6 +17,8 @@ mongoose.connect(process.env.MONGO_URI)
   })
   .catch(err => console.error(err));
 
+app.get('/', (req, res) => res.json({ message: 'API is running' }));
+
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/products', require('./routes/products'));
 app.use('/api/cart', require('./routes/cart'));
