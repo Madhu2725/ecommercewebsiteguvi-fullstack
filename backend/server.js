@@ -8,8 +8,13 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+const seedIfEmpty = require('./autoSeed');
+
 mongoose.connect(process.env.MONGO_URI)
-  .then(() => console.log('MongoDB connected'))
+  .then(async () => {
+    console.log('MongoDB connected');
+    await seedIfEmpty();
+  })
   .catch(err => console.error(err));
 
 app.use('/api/auth', require('./routes/auth'));

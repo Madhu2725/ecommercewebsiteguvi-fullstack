@@ -1,5 +1,9 @@
 # Ecommerce website
 
+## Live storefront
+
+[Open the deployed shop](https://ecommerce-guvi-madhu.netlify.app/)
+
 ## Requirements
 
 - Node.js and npm
