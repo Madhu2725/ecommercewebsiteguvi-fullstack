@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const api = axios.create({ baseURL: process.env.REACT_APP_API_URL || 'https://ecommerce-backend.onrender.com/api' });
+const api = axios.create({ baseURL: process.env.REACT_APP_API_URL || 'https://ecommercewebsiteguvi-fullstack.onrender.com/api' });
 
 api.interceptors.request.use(config => {
   const token = localStorage.getItem('token');
